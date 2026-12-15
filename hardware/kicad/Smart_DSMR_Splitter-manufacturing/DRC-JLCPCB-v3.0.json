@@ -1,0 +1,1231 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:56:28",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "Smart_DSMR_Splitter.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH-pad van H4",
+                    "pos": {
+                        "x": 191.407,
+                        "y": 111.199
+                    },
+                    "uuid": "5d659f79-c4e5-4172-bb81-f8b9aa0be1a4"
+                },
+                {
+                    "description": "Footprint P5",
+                    "pos": {
+                        "x": 186.073,
+                        "y": 109.802
+                    },
+                    "uuid": "27491e3e-8879-4a6c-b2db-a2643c0c97e2"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH-pad van H2",
+                    "pos": {
+                        "x": 116.223,
+                        "y": 111.199
+                    },
+                    "uuid": "fd84110d-673f-407e-9332-3f8e79de37a7"
+                },
+                {
+                    "description": "Footprint P1",
+                    "pos": {
+                        "x": 127.145,
+                        "y": 109.802
+                    },
+                    "uuid": "cc2aa9b1-210e-420f-880f-58ff03d4d8ed"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment op BoardOutLine",
+                    "pos": {
+                        "x": 193.82,
+                        "y": 118.438
+                    },
+                    "uuid": "a0f616be-cf76-4e68-814e-6a3cf243fc63"
+                },
+                {
+                    "description": "Segment van P5 op TopSilkLayer",
+                    "pos": {
+                        "x": 177.328,
+                        "y": 120.614
+                    },
+                    "uuid": "6de549d8-689b-4648-8cf3-27ae1c759b4a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment op BoardOutLine",
+                    "pos": {
+                        "x": 193.82,
+                        "y": 118.438
+                    },
+                    "uuid": "a0f616be-cf76-4e68-814e-6a3cf243fc63"
+                },
+                {
+                    "description": "Segment van P5 op TopSilkLayer",
+                    "pos": {
+                        "x": 189.248,
+                        "y": 107.262
+                    },
+                    "uuid": "77b426f6-e45f-4d08-bc8d-6c0e84d4b825"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment op BoardOutLine",
+                    "pos": {
+                        "x": 193.82,
+                        "y": 118.438
+                    },
+                    "uuid": "a0f616be-cf76-4e68-814e-6a3cf243fc63"
+                },
+                {
+                    "description": "Segment van P4 op TopSilkLayer",
+                    "pos": {
+                        "x": 162.596,
+                        "y": 120.614
+                    },
+                    "uuid": "437db540-b192-452f-990e-b4251d2958d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment op BoardOutLine",
+                    "pos": {
+                        "x": 193.82,
+                        "y": 118.438
+                    },
+                    "uuid": "a0f616be-cf76-4e68-814e-6a3cf243fc63"
+                },
+                {
+                    "description": "Segment van P4 op TopSilkLayer",
+                    "pos": {
+                        "x": 174.516,
+                        "y": 107.262
+                    },
+                    "uuid": "f9d769bd-790b-41fe-9501-a130a915eca1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment op BoardOutLine",
+                    "pos": {
+                        "x": 193.82,
+                        "y": 118.438
+                    },
+                    "uuid": "a0f616be-cf76-4e68-814e-6a3cf243fc63"
+                },
+                {
+                    "description": "Segment van P3 op TopSilkLayer",
+                    "pos": {
+                        "x": 147.8639,
+                        "y": 120.614
+                    },
+                    "uuid": "ef87c1aa-098f-4b5e-a648-29bdb8bf789a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment op BoardOutLine",
+                    "pos": {
+                        "x": 193.82,
+                        "y": 118.438
+                    },
+                    "uuid": "a0f616be-cf76-4e68-814e-6a3cf243fc63"
+                },
+                {
+                    "description": "Segment van P3 op TopSilkLayer",
+                    "pos": {
+                        "x": 159.7839,
+                        "y": 107.262
+                    },
+                    "uuid": "9dab4fcd-be40-4d9e-99fa-244f94d875a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment op BoardOutLine",
+                    "pos": {
+                        "x": 113.937,
+                        "y": 90.752
+                    },
+                    "uuid": "0760934e-c305-40cd-86e6-00cc8fc1c5a5"
+                },
+                {
+                    "description": "Segment van USB1 op TopSilkLayer",
+                    "pos": {
+                        "x": 134.829,
+                        "y": 90.089
+                    },
+                    "uuid": "2bbcf54c-35ee-4fa0-963d-30b633bbd0bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment op BoardOutLine",
+                    "pos": {
+                        "x": 113.937,
+                        "y": 90.752
+                    },
+                    "uuid": "0760934e-c305-40cd-86e6-00cc8fc1c5a5"
+                },
+                {
+                    "description": "Segment van USB1 op TopSilkLayer",
+                    "pos": {
+                        "x": 143.769,
+                        "y": 90.089
+                    },
+                    "uuid": "b635a761-3c61-4825-837b-6c67013cd19e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment op BoardOutLine",
+                    "pos": {
+                        "x": 193.82,
+                        "y": 118.438
+                    },
+                    "uuid": "a0f616be-cf76-4e68-814e-6a3cf243fc63"
+                },
+                {
+                    "description": "Segment van P1 op TopSilkLayer",
+                    "pos": {
+                        "x": 118.4,
+                        "y": 120.614
+                    },
+                    "uuid": "45f48222-cb25-4d9f-b8ce-7a6dd216175f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment op BoardOutLine",
+                    "pos": {
+                        "x": 193.82,
+                        "y": 118.438
+                    },
+                    "uuid": "a0f616be-cf76-4e68-814e-6a3cf243fc63"
+                },
+                {
+                    "description": "Segment van P1 op TopSilkLayer",
+                    "pos": {
+                        "x": 130.32,
+                        "y": 107.262
+                    },
+                    "uuid": "aacd79a1-4bcd-4988-a9bc-2ac54449fc0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment op BoardOutLine",
+                    "pos": {
+                        "x": 193.82,
+                        "y": 118.438
+                    },
+                    "uuid": "a0f616be-cf76-4e68-814e-6a3cf243fc63"
+                },
+                {
+                    "description": "Segment van P2 op TopSilkLayer",
+                    "pos": {
+                        "x": 133.1319,
+                        "y": 120.614
+                    },
+                    "uuid": "203c9041-6756-4e32-85c4-4d51f42ff08f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment op BoardOutLine",
+                    "pos": {
+                        "x": 193.82,
+                        "y": 118.438
+                    },
+                    "uuid": "a0f616be-cf76-4e68-814e-6a3cf243fc63"
+                },
+                {
+                    "description": "Segment van P2 op TopSilkLayer",
+                    "pos": {
+                        "x": 145.0519,
+                        "y": 107.262
+                    },
+                    "uuid": "9d41ec94-b4cb-445d-95e0-6492bab32508"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [P5_LED] van R12 op TopLayer",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 105.23
+                    },
+                    "uuid": "104a4934-532a-4e36-aae0-81df2cfe4fdb"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [DR5_1] van R12 op TopLayer",
+                    "pos": {
+                        "x": 180.0,
+                        "y": 105.23
+                    },
+                    "uuid": "100f7ae1-ef9e-46a9-a6eb-e6f4bb363937"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [F1_1] van F1 op TopLayer",
+                    "pos": {
+                        "x": 129.7745,
+                        "y": 93.546
+                    },
+                    "uuid": "b812b323-3bdb-4308-b2c0-64f76cce02af"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [F1_2] van F1 op TopLayer",
+                    "pos": {
+                        "x": 132.0595,
+                        "y": 93.546
+                    },
+                    "uuid": "b4e0459d-111e-4e91-a7c5-553d9f634263"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] van C4 op TopLayer",
+                    "pos": {
+                        "x": 154.277,
+                        "y": 92.5
+                    },
+                    "uuid": "832b6838-78da-4f92-8994-21bd9c69e16d"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] van C4 op TopLayer",
+                    "pos": {
+                        "x": 152.277,
+                        "y": 92.5
+                    },
+                    "uuid": "bca5fda3-69e5-4694-a861-3a092f60a9ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] van R9 op TopLayer",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 105.23
+                    },
+                    "uuid": "d8f0570f-36ae-480f-8585-3f6440084193"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [P4_DR] van R9 op TopLayer",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 105.23
+                    },
+                    "uuid": "1332b1dd-5fbc-4a85-b07f-81b27188ad4f"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] van R8 op TopLayer",
+                    "pos": {
+                        "x": 127.542,
+                        "y": 105.23
+                    },
+                    "uuid": "a23faed2-f7ae-486c-805f-2e08ff09b8c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [P2_DR] van R8 op TopLayer",
+                    "pos": {
+                        "x": 129.542,
+                        "y": 105.23
+                    },
+                    "uuid": "99612f57-9abc-4f11-be28-651f134e0428"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [U1_16] van R6 op TopLayer",
+                    "pos": {
+                        "x": 156.879,
+                        "y": 105.222
+                    },
+                    "uuid": "9b0b0077-a97a-455f-9346-bcd7858f20ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [DR4_1] van R6 op TopLayer",
+                    "pos": {
+                        "x": 158.879,
+                        "y": 105.222
+                    },
+                    "uuid": "93e93aca-d310-417e-8b37-c2e5bb9c2e2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [R4_1] van R4 op TopLayer",
+                    "pos": {
+                        "x": 119.287,
+                        "y": 105.23
+                    },
+                    "uuid": "1f80cef0-e629-4887-a94c-be53ba7a432e"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [U1_12] van R4 op TopLayer",
+                    "pos": {
+                        "x": 121.287,
+                        "y": 105.23
+                    },
+                    "uuid": "71fbf8fe-2947-4b03-aaaa-f5afdd162e81"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] van R10 op TopLayer",
+                    "pos": {
+                        "x": 163.356,
+                        "y": 105.23
+                    },
+                    "uuid": "9439ef92-1cce-4566-b159-d21d03fce4ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [P3_DR] van R10 op TopLayer",
+                    "pos": {
+                        "x": 165.356,
+                        "y": 105.23
+                    },
+                    "uuid": "3d0f0b5c-031c-4d94-9eb9-68fdb44d8c96"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] van R11 op TopLayer",
+                    "pos": {
+                        "x": 186.5,
+                        "y": 105.23
+                    },
+                    "uuid": "123c3b05-2f10-43ea-8616-8475485a8a17"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [P5_DR] van R11 op TopLayer",
+                    "pos": {
+                        "x": 188.5,
+                        "y": 105.23
+                    },
+                    "uuid": "1b6994bd-8e9e-407c-9529-9e9b954f3632"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] van C3 op TopLayer",
+                    "pos": {
+                        "x": 159.5,
+                        "y": 100.739
+                    },
+                    "uuid": "05ed1aae-4201-4116-8d17-2984901661b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] van C3 op TopLayer",
+                    "pos": {
+                        "x": 159.5,
+                        "y": 98.739
+                    },
+                    "uuid": "4fccb5be-9175-4211-a036-d5a671b51d76"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [R7_1] van R7 op TopLayer",
+                    "pos": {
+                        "x": 171.738,
+                        "y": 105.23
+                    },
+                    "uuid": "3a95c217-36ea-4d98-9879-e2d7c1edb99a"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [DR3_1] van R7 op TopLayer",
+                    "pos": {
+                        "x": 173.738,
+                        "y": 105.23
+                    },
+                    "uuid": "8499f969-68ab-4bee-b14d-f15d198bdae0"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] van C2 op TopLayer",
+                    "pos": {
+                        "x": 149.0001,
+                        "y": 105.2246
+                    },
+                    "uuid": "b5cf64c5-8abb-417e-8b6a-1bb267541084"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] van C2 op TopLayer",
+                    "pos": {
+                        "x": 151.0,
+                        "y": 105.2246
+                    },
+                    "uuid": "00bae2d9-4180-4994-b0c4-95078ad238dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 1 [R5_1] van R5 op TopLayer",
+                    "pos": {
+                        "x": 134.019,
+                        "y": 105.23
+                    },
+                    "uuid": "5862fcdb-54b8-451e-afab-46aaad8bf9c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is twijfelachtig (Negatieve soldeerpastamarges groter dan pad; er wordt geen soldeerpastamasker aangemaakt)",
+            "items": [
+                {
+                    "description": "Pad 2 [U1_13] van R5 op TopLayer",
+                    "pos": {
+                        "x": 136.019,
+                        "y": 105.23
+                    },
+                    "uuid": "7a734a89-d44f-4e32-b13b-f75b79fa5743"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment van C1 op TopSilkLayer",
+                    "pos": {
+                        "x": 128.703,
+                        "y": 97.665
+                    },
+                    "uuid": "7ddba2f1-e26a-45d5-8ac6-44be884a0438"
+                },
+                {
+                    "description": "Referentieveld van C1",
+                    "pos": {
+                        "x": 127.107,
+                        "y": 96.3146
+                    },
+                    "uuid": "d801a21f-412d-4607-9453-44fe7a5cf4f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Boog van C1 op TopSilkLayer",
+                    "pos": {
+                        "x": 130.951424,
+                        "y": 99.133553
+                    },
+                    "uuid": "2a4b1265-e617-45b1-83b2-f761bbfb38b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Boog van C1 op TopSilkLayer",
+                    "pos": {
+                        "x": 130.882576,
+                        "y": 99.134447
+                    },
+                    "uuid": "cbdb174b-3ba8-4b72-b350-90476ae6d5cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment van D2 op TopSilkLayer",
+                    "pos": {
+                        "x": 137.7564,
+                        "y": 99.5508
+                    },
+                    "uuid": "b323415b-8bbf-4705-9e7d-1df14e02e028"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment van D2 op TopSilkLayer",
+                    "pos": {
+                        "x": 137.7564,
+                        "y": 101.0032
+                    },
+                    "uuid": "65a5fa25-52f8-45fc-b429-c4d4dd4fa3b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment van D1 op TopSilkLayer",
+                    "pos": {
+                        "x": 140.7338,
+                        "y": 99.5508
+                    },
+                    "uuid": "a0cd2f8e-3a77-448c-b754-90975854090c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment van D1 op TopSilkLayer",
+                    "pos": {
+                        "x": 140.7338,
+                        "y": 101.0032
+                    },
+                    "uuid": "9ea041bf-f935-41e9-aba2-a39edf4abad7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van P1 op TopSilkLayer",
+                    "pos": {
+                        "x": 118.4,
+                        "y": 120.614
+                    },
+                    "uuid": "45f48222-cb25-4d9f-b8ce-7a6dd216175f"
+                },
+                {
+                    "description": "NPTH-pad van P1",
+                    "pos": {
+                        "x": 118.4,
+                        "y": 114.5719
+                    },
+                    "uuid": "0bb86e77-8d31-46cf-b960-cd718c53bcb9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van P1 op TopSilkLayer",
+                    "pos": {
+                        "x": 130.32,
+                        "y": 107.262
+                    },
+                    "uuid": "aacd79a1-4bcd-4988-a9bc-2ac54449fc0b"
+                },
+                {
+                    "description": "NPTH-pad van P1",
+                    "pos": {
+                        "x": 130.3251,
+                        "y": 114.5719
+                    },
+                    "uuid": "eb52fd31-9310-4e89-98c4-c22e53dfa5c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van P2 op TopSilkLayer",
+                    "pos": {
+                        "x": 133.1319,
+                        "y": 120.614
+                    },
+                    "uuid": "203c9041-6756-4e32-85c4-4d51f42ff08f"
+                },
+                {
+                    "description": "NPTH-pad van P2",
+                    "pos": {
+                        "x": 133.132,
+                        "y": 114.5719
+                    },
+                    "uuid": "7e520910-48d0-4172-8397-b9731ad7ae96"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van P5 op TopSilkLayer",
+                    "pos": {
+                        "x": 177.328,
+                        "y": 120.614
+                    },
+                    "uuid": "6de549d8-689b-4648-8cf3-27ae1c759b4a"
+                },
+                {
+                    "description": "NPTH-pad van P5",
+                    "pos": {
+                        "x": 177.328,
+                        "y": 114.5719
+                    },
+                    "uuid": "463622d8-1bd5-4be9-9966-1862399dd0b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van P5 op TopSilkLayer",
+                    "pos": {
+                        "x": 189.248,
+                        "y": 107.262
+                    },
+                    "uuid": "77b426f6-e45f-4d08-bc8d-6c0e84d4b825"
+                },
+                {
+                    "description": "NPTH-pad van P5",
+                    "pos": {
+                        "x": 189.2531,
+                        "y": 114.5719
+                    },
+                    "uuid": "83a50742-89a6-4cbc-871e-9f80bd868d93"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van P4 op TopSilkLayer",
+                    "pos": {
+                        "x": 162.596,
+                        "y": 120.614
+                    },
+                    "uuid": "437db540-b192-452f-990e-b4251d2958d3"
+                },
+                {
+                    "description": "NPTH-pad van P4",
+                    "pos": {
+                        "x": 162.596,
+                        "y": 114.5719
+                    },
+                    "uuid": "5a46e246-303b-4350-8124-ae4d26834775"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van P4 op TopSilkLayer",
+                    "pos": {
+                        "x": 174.516,
+                        "y": 107.262
+                    },
+                    "uuid": "f9d769bd-790b-41fe-9501-a130a915eca1"
+                },
+                {
+                    "description": "NPTH-pad van P4",
+                    "pos": {
+                        "x": 174.5211,
+                        "y": 114.5719
+                    },
+                    "uuid": "efadda06-02a8-46c0-9c94-1d9b1f985041"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van USB1 op TopSilkLayer",
+                    "pos": {
+                        "x": 134.829,
+                        "y": 90.089
+                    },
+                    "uuid": "2bbcf54c-35ee-4fa0-963d-30b633bbd0bf"
+                },
+                {
+                    "description": "PTH-pad 4 [<no net>] van USB1",
+                    "pos": {
+                        "x": 134.979,
+                        "y": 92.5389
+                    },
+                    "uuid": "c7005bb4-a60c-4a2c-8f4c-4de746698578"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van USB1 op TopSilkLayer",
+                    "pos": {
+                        "x": 137.0401,
+                        "y": 96.889
+                    },
+                    "uuid": "8554a793-b50a-4663-8a62-5111b5695bb5"
+                },
+                {
+                    "description": "PTH-pad B12 [GND] van USB1",
+                    "pos": {
+                        "x": 137.7788,
+                        "y": 96.8391
+                    },
+                    "uuid": "3f53f7a3-e519-4ab8-95b7-26969aabd170"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van USB1 op TopSilkLayer",
+                    "pos": {
+                        "x": 138.4307,
+                        "y": 96.889
+                    },
+                    "uuid": "5fe3001c-816e-4c50-b8f3-7d55cf92cb4d"
+                },
+                {
+                    "description": "PTH-pad B12 [GND] van USB1",
+                    "pos": {
+                        "x": 137.7788,
+                        "y": 96.8391
+                    },
+                    "uuid": "3f53f7a3-e519-4ab8-95b7-26969aabd170"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van USB1 op TopSilkLayer",
+                    "pos": {
+                        "x": 138.4307,
+                        "y": 96.889
+                    },
+                    "uuid": "5fe3001c-816e-4c50-b8f3-7d55cf92cb4d"
+                },
+                {
+                    "description": "PTH-pad A9 [F1_1] van USB1",
+                    "pos": {
+                        "x": 140.8189,
+                        "y": 96.8391
+                    },
+                    "uuid": "9528cb55-bf9e-4987-9bd9-808e12cd42ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van USB1 op TopSilkLayer",
+                    "pos": {
+                        "x": 143.769,
+                        "y": 90.089
+                    },
+                    "uuid": "b635a761-3c61-4825-837b-6c67013cd19e"
+                },
+                {
+                    "description": "PTH-pad 5 [<no net>] van USB1",
+                    "pos": {
+                        "x": 143.619,
+                        "y": 92.5389
+                    },
+                    "uuid": "c4544737-9995-453e-8883-f024dad1eda8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van USB1 op TopSilkLayer",
+                    "pos": {
+                        "x": 141.4706,
+                        "y": 96.889
+                    },
+                    "uuid": "4f3e467d-1846-40b2-9f91-d120ccd24d16"
+                },
+                {
+                    "description": "PTH-pad A9 [F1_1] van USB1",
+                    "pos": {
+                        "x": 140.8189,
+                        "y": 96.8391
+                    },
+                    "uuid": "9528cb55-bf9e-4987-9bd9-808e12cd42ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van P3 op TopSilkLayer",
+                    "pos": {
+                        "x": 147.8639,
+                        "y": 120.614
+                    },
+                    "uuid": "ef87c1aa-098f-4b5e-a648-29bdb8bf789a"
+                },
+                {
+                    "description": "NPTH-pad van P3",
+                    "pos": {
+                        "x": 147.864,
+                        "y": 114.5719
+                    },
+                    "uuid": "f0bf9742-77e4-4ee9-b756-0b3c6d69bcc2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van P3 op TopSilkLayer",
+                    "pos": {
+                        "x": 159.7839,
+                        "y": 107.262
+                    },
+                    "uuid": "9dab4fcd-be40-4d9e-99fa-244f94d875a6"
+                },
+                {
+                    "description": "NPTH-pad van P3",
+                    "pos": {
+                        "x": 159.789,
+                        "y": 114.5719
+                    },
+                    "uuid": "9b6f9e4d-2d17-4441-8177-4efa40a5378a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment van P2 op TopSilkLayer",
+                    "pos": {
+                        "x": 145.0519,
+                        "y": 107.262
+                    },
+                    "uuid": "9d41ec94-b4cb-445d-95e0-6492bab32508"
+                },
+                {
+                    "description": "NPTH-pad van P2",
+                    "pos": {
+                        "x": 145.0571,
+                        "y": 114.5719
+                    },
+                    "uuid": "a8839902-0219-4597-a3c5-4b9622e5d3cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}
