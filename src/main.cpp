@@ -11,6 +11,8 @@
 #define P3_LED  19 //39  // P3 Data request led
 #define P4_DR   23 //18  // P4 Data request
 #define P4_LED  18 //38  // P4 Data request led
+#define P5_DR   24       // P5 Data request  (PD2, chip pin 22)
+#define P5_LED  38       // P5 Data request led (PF4, chip pin 38, PWM via TCB0)
 
 #define GREEN_BRIGHTNESS  16
 #define BLUE_BRIGHTNESS   64
@@ -32,6 +34,8 @@ void setup() {
   pinMode(P3_LED,OUTPUT);  
   pinMode(P4_DR,INPUT);
   pinMode(P4_LED,OUTPUT);
+  pinMode(P5_DR,INPUT);
+  pinMode(P5_LED,OUTPUT);
 
   //digitalWrite(P1_LED,HIGH);
   analogWrite(P1_LED,GREEN_BRIGHTNESS);
@@ -41,14 +45,17 @@ void setup() {
   analogWrite(P3_LED,BLUE_BRIGHTNESS);
   //digitalWrite(P4_LED,HIGH);
   analogWrite(P4_LED,BLUE_BRIGHTNESS);
+  analogWrite(P5_LED,BLUE_BRIGHTNESS);
   delay(2000);
   digitalWrite(P1_LED,LOW);
   //digitalWrite(P2_LED,LOW);
   //digitalWrite(P3_LED,LOW);
   //digitalWrite(P4_LED,LOW);
 
-  Serial.begin (115200,SERIAL_8N1);  //  UART0: Rx = pin 1,  Telgram receive port, attached to DSMR P1 port receiving telegrams at maximum interval, no send pin nessesary
+  Serial.begin (115200,SERIAL_8N1);  //  UART0: Rx = pin 1,  Telgram receive port, attached to DSMR P1 port receiving telegrams at maximum interval
+                                     //  UART0: Tx = pin 0 (PA0), send port for P5
   PORTA_PIN1CTRL |= PORT_INVEN_bm;   //  invert input
+  PORTA_PIN0CTRL |= PORT_INVEN_bm;   //  invert output (P5)
   Serial1.begin(115200,SERIAL_8N1);  //  UART1: Tx = pin 14
   PORTC_PIN0CTRL |= PORT_INVEN_bm;   //  invert output
 #ifndef USE_MONITOR  
@@ -73,6 +80,8 @@ void loop() {
   else digitalWrite(P3_LED, LOW);
   if (digitalRead(P4_DR) == HIGH) analogWrite(P4_LED,BLUE_BRIGHTNESS);
   else digitalWrite(P4_LED, LOW);
+  if (digitalRead(P5_DR) == HIGH) analogWrite(P5_LED,BLUE_BRIGHTNESS);
+  else digitalWrite(P5_LED, LOW);
   reader.loop();                          // Allow the reader to check the serial buffer regularly
   if (reader.available()) {               // A complete and correct telegram has been received
     //digitalWrite(P1_LED, HIGH);
@@ -91,6 +100,11 @@ void loop() {
       Serial3.print("/");                 // this whas stripped from the stored telegram so it has to be send ahead
       Serial3.print(reader.raw());        // sends the telegram that whas stored by the reader
       Serial3.print(reader.rawCRC());     // this whas stripped from the stored telegram so it has to be sent afterwards
+    }
+    if (digitalRead(P5_DR) == HIGH) {
+      Serial.print("/");                  // UART0 Tx (PA0): RX of this UART still receives the P1 telegram
+      Serial.print(reader.raw());
+      Serial.print(reader.rawCRC());
     }
     reader.clear();                       // clears the stored telegram if we don't parse
     if (millis() < (time_now + blinkTime)) { 
